@@ -6,5 +6,6 @@ Intervenants de TP:
 GpA - Felipe Figueredo Rocha (felipe.figueredo-rocha@u-pec.fr)
 GpB - Sara Touhami (sara-touhami@u-pec.fr)
 
-*License*
-Ce dépôt est également distribué sous licence CC BY-NC-SA 4.0, par son auteur, Felipe ROCHA (felipe.figueredo-rocha@u-pec.fr, 2026).
+**License**
+
+Ce dépôt est distribué sous licence CC BY-NC-SA 4.0, par son auteur, Felipe ROCHA (felipe.figueredo-rocha@u-pec.fr, 2026).
